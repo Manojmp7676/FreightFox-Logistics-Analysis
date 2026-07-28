@@ -1,0 +1,100 @@
+# FreightFox Shipment Performance & Logistics Analytics Dashboard
+
+## Overview
+
+This project focuses on analyzing shipment operations to uncover meaningful business insights from logistics data. Using Python for data preparation and Power BI for visualization, the dashboard highlights delivery performance, freight costs, carrier efficiency, customer activity, and regional trends. The goal is to transform raw shipment data into actionable insights that support operational and business decisions.
+
+---
+
+## Project Objectives
+
+- Analyze shipment performance across different regions.
+- Evaluate on-time delivery and identify delay patterns.
+- Understand the relationship between freight cost and shipment distance.
+- Compare carrier performance based on operational metrics.
+- Identify customers with high shipment activity.
+- Build an interactive dashboard for easy business analysis.
+
+---
+
+## Tools Used
+
+- Python
+- Pandas
+- NumPy
+- Jupyter Notebook
+- Power BI
+
+---
+
+## Data Preparation
+
+The dataset was prepared before analysis by performing the following steps:
+
+- Removed duplicate records.
+- Handled missing values where necessary.
+- Converted date fields into the correct format.
+- Created additional columns to support delay analysis.
+- Verified data consistency before visualization.
+
+---
+
+## Dashboard Highlights
+
+The dashboard provides an interactive view of logistics performance through:
+
+- Total Shipments
+- Delivered Shipments
+- Delayed Shipments
+- In-Transit Shipments
+- Cancelled Shipments
+- Total Freight Cost
+- Carrier-wise Delay Analysis
+- Shipment Status Distribution
+- Distance vs Freight Cost Analysis
+- Monthly Shipment Trend
+- Top Customers by Shipment Volume
+- Shipment Mode Distribution
+- Regional Freight Cost Comparison
+- Freight Cost by Carrier
+
+Interactive filters allow users to explore insights by Region, Carrier, and Shipment Mode.
+
+---
+
+## Key Findings
+
+- The Central region recorded the highest delivery delay percentage.
+- Freight cost generally increases as shipment distance increases.
+- CARR_07 recorded noticeably higher freight costs than other carriers.
+- Delivered shipments account for the majority of total shipments.
+- Carrier performance has a significant impact on delivery delays.
+- Regional analysis helps identify areas that require operational improvements.
+
+---
+
+## Business Value
+
+This dashboard enables stakeholders to:
+
+- Monitor shipment performance in real time.
+- Identify regions and carriers with higher delays.
+- Compare freight costs across carriers and regions.
+- Track shipment trends over time.
+- Support operational decision-making through interactive reporting.
+
+---
+
+## Future Improvements
+
+- Integrate live shipment tracking data.
+- Build predictive models for delivery delays.
+- Add automated alerts for abnormal shipment performance.
+- Include additional KPIs for carrier service-level monitoring.
+- Connect the dashboard to a real-time database for continuous updates.
+
+---
+
+## Conclusion
+
+This project demonstrates how data analytics can improve visibility into logistics operations. By combining Python for data processing with Power BI for visualization, the dashboard provides a clear and interactive view of shipment performance, helping businesses identify trends, monitor key metrics, and make informed operational decisions.
